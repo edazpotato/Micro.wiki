@@ -1,3 +1,3 @@
-# Welcome to the Micro wiki!
+Welcome to the Micro wiki!
 
 Page not finished 〒▽〒
