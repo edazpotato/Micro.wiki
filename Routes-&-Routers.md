@@ -14,7 +14,7 @@ Then import the `Router` function from express and initialize the router:
 Now we can choose to export this router in a couple of ways:
 1. Use DRL w/ object metadata
 2. Use DRL w/ export
-3. Be boring and export directly to `./src/index.ts`
+3. Export without DRL
 
 _**Note**: DRL stands for "Dynamic Route Loading"_
 
@@ -48,9 +48,9 @@ As an alternative still using DRL, you can export the hook separately from the r
 ```
 
 ***
-### Export without DRL _(Not Recommended)_
+### Export without DRL
 
-Lastly you can be boring and export directly to `./src/index.ts`.
+Lastly you can export directly to `./src/index.ts` without using DRL.
 
 _**Note**: This method is not recommended and is here purely for reference.
 You will most likely be asked to change to another method if you submit a pull request with it._
