@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/edazpotato/Micro/wiki)
 - Frontend
 - Backend
   - [Routes & Routers](https://github.com/edazpotato/Micro/wiki/Routes-&-Routers)
