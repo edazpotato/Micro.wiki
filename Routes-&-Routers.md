@@ -13,7 +13,6 @@ Then import the `Router` function from express and initialize the router:
 
 Now we can choose to export this router in a couple of ways:
 1. Use DRL w/ object metadata
-2. Use DRL w/ export
 3. Export without DRL
 
 _**Note**: DRL stands for "Dynamic Route Loading"_
@@ -25,26 +24,15 @@ First we'll start off with the two more standard methods using DRL.
 
 To export with metadata you simply define a property on `MyRouter`, and export it as default:
 ```ts
-  const MyRouter = Object.defineProperty(Router(), "hook", {value: "/myRoute"})
+  const MyRouter = server.router("/myRouter")
 
   export default MyRouter
 ```
-This will hook the router you created to `/myRoute`.
+This will hook the router you created to `/myRouter`.
 
 _**Note**: Routers can be exported as `router` rather than default:_
 ```ts
   export const router = MyRouter
-```
-
-***
-### DRL w/ export
-
-As an alternative still using DRL, you can export the hook separately from the router:
-```ts
-  const MyRouter = Router()
-
-  export default MyRouter
-  export const hook = '/myRoute'
 ```
 
 ***
