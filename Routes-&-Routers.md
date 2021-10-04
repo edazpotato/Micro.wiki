@@ -38,7 +38,7 @@ _**Note**: Routers can be exported as `router` rather than default:_
 ***
 ### Export without DRL
 
-Lastly you can export directly to `./src/index.ts` without using DRL.
+Alternatively you can export directly to `./src/index.ts` without using DRL.
 
 _**Note**: This method is not recommended and is here purely for reference.
 You will most likely be asked to change to another method if you submit a pull request with it._
