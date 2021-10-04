@@ -11,7 +11,7 @@ Then import the `Router` function from express and initialize the router:
 
 ## Exporting Routes
 
-Now we can choose to export this router in a couple of ways:
+Now we can choose to export this router in two ways:
 1. Use DRL w/ object metadata
 3. Export without DRL
 
